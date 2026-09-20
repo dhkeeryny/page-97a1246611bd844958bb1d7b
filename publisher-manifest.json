@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "df51d32db0709c3b6a55221a",
+  "owner": "dhkeeryny",
+  "repo": "page-97a1246611bd844958bb1d7b",
+  "title": "比特云(Bitcloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "97a1246611bd844958bb1d7b",
+      "a": "比特云(Bitcloud)",
+      "b": "机场官网线路发布页",
+      "entity": "比特云(Bitcloud)",
+      "brand": "比特云(Bitcloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "50ef832b1ddd57451b218cc5a898d790bd24c119973cd9d9445c8d0c6371df35",
+      "content": {
+        "primary_entity": "比特云(Bitcloud)",
+        "keyword1": "比特云(Bitcloud)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_HERO_SUBTITLE": "比特云连接全球节点",
+          "AI_HERO_INTRO": "比特云提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量，支持 3 到 20 台设备在线，面向个人浏览、流媒体解锁与专线加速场景。",
+          "AI_VISUAL_TITLE": "比特云全球加速订阅",
+          "AI_HIGHLIGHT_1": "三档订阅满足不同流量需求",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备在线",
+          "AI_FEATURES_TITLE": "比特云核心能力",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度到线路类型，比特云套餐按需分层，方便按使用强度快速选定。",
+          "AI_FEATURE_TITLE_1": "套餐按流量分层",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按日常用量选择合适档位。",
+          "AI_FEATURE_TITLE_2": "设备数量灵活",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，多设备家庭或小团队可覆盖。",
+          "AI_FEATURE_TITLE_3": "订阅周期可选",
+          "AI_FEATURE_TEXT_3": "基础版月付 15 元，旗舰版 35 元，团队版 85 元；年付分别为 150 元、350 元和 850 元，按使用周期挑选。",
+          "AI_CLIENTS_TITLE": "选择配套客户端",
+          "AI_CLIENTS_INTRO": "比特云订阅可在多种常用客户端中导入，不同系统对应不同客户端，按设备选择参考。",
+          "AI_PLANS_TITLE": "对比比特云套餐",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与专线加速，团队版面向多设备高流量场景，按需对比月付与年付价格。",
+          "AI_GUIDE_TITLE": "比特云订阅配置步骤",
+          "AI_GUIDE_INTRO": "选择套餐、核对设备与线路适配，再按客户端文档导入订阅信息。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版或团队版中选择一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备系统与客户端类型，核对套餐包含的设备数量与线路类型是否满足使用场景。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "打开所选客户端，参照对应客户端文档导入比特云订阅信息，完成节点连接配置。",
+          "AI_FAQ_TITLE": "比特云常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "比特云套餐的流量用完了会怎样？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、旗舰版 300GB、团队版 1000GB 流量用尽后，通常需要等待下个计费周期恢复或调整套餐，具体以购买时页面说明为准。",
+          "AI_FAQ_QUESTION_2": "一个比特云账号能同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，超出数量可能无法同时在线，可按需升级套餐。",
+          "AI_FAQ_QUESTION_3": "比特云旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_3": "旗舰版的 IPLC 专线针对游戏加速与低延迟连接优化，适合对线路稳定性要求较高的使用场景，同时包含全节点流媒体解锁。",
+          "AI_FAQ_QUESTION_4": "比特云订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "在购买后获取订阅信息，打开所选的常用客户端，参照该客户端文档导入订阅链接或配置，即可完成节点连接。",
+          "AI_FAQ_QUESTION_5": "比特云年付与月付有什么区别？",
+          "AI_FAQ_ANSWER_5": "基础版年付 150 元、旗舰版年付 350 元、团队版年付 850 元，相比月付累计价格更低，适合长期稳定使用。",
+          "AI_CLOSING_TITLE": "开始使用比特云",
+          "AI_CLOSING_TEXT": "按流量与设备数量选择合适的比特云套餐，完成客户端配置即可连接全球节点。",
+          "AI_DESCRIPTION": "，比特云提供基础版、旗舰版与团队版订阅，覆盖每月 100GB 到 1000GB 流量，支持 3 到 20 台设备在线。旗舰版含 IPLC 专线游戏加速优化与全节点流媒体解锁，团队版面向多设备高流量场景。年付方案折算价格更低，搭配常用客户端可完成订阅导入。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cnitb.cn",
+    "host": "cnitb.cn"
+  },
+  "file_hashes": {
+    "index.html": "b9c48fb6866cd856d38411a2a8240039460fe33553db116f26c98f81d3fef775",
+    "sitemap.xml": "c77bbaed64f137827b63526cc51896c5f8e8f1004561033730e6985976710373",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bd546986d327425c78675bb8abfa20a7c929fb681b935ea7d702fb89f1f73cbe",
+    "robots.txt": "ac71a8e52ee7425cb730b2f8f3591f92a25e98da37d67553237fa0217876fa51",
+    "379d009f77645d31cc40e64be48ed4bb.txt": "7c9a75d19e794c6d8b72eaa540baf4cff41395095ac219a9a75deb74a268d948"
+  },
+  "revision": "7779ecabf6328ae4e17838bc6411361d468d5e42023fcecdad45e10d69942b95"
+}
